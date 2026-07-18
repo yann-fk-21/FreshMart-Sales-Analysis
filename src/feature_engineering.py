@@ -25,7 +25,7 @@ def transform_date_to_day_month_year(df: pd.DataFrame, date: str="Date",
     df.drop(columns=[date], inplace=True)
 
     if is_month_str:
-        df['Month'].apply(lambda x: month_str[x-1])
+        df['Month'] = df['Month'].apply(lambda x: month_str[x-1])
 
     return df
 
