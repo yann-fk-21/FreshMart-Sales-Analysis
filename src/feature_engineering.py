@@ -46,7 +46,7 @@ def transform_time_to_hour_minute_period(df: pd.DataFrame, time: str,
     """
 
     if has_am_pm_format:
-        df['Period Time'] = df[time].apply(lambda time_value: time_value.split(' ')[1])
+        df['Period time'] = df[time].apply(lambda time_value: time_value.split(' ')[1])
         df[time] = df[time].apply(lambda time_value: time_value.split(' ')[0])
 
     df['Hour'] = df[time].apply(lambda time_value: time_value.split(':')[0])

@@ -1,4 +1,4 @@
-Invoice ID,Branch,City,Customer type,Gender,Product line,Unit price,Quantity,Tax 5%,Sales,Payment,Cogs,Gross margin,Gross income,Rating,Day,Month,Year,Period Time,Hour,Minute
+Invoice ID,Branch,City,Customer type,Gender,Product line,Unit price,Quantity,Tax 5%,Sales,Payment,Cogs,Gross margin,Gross income,Rating,Day,Month,Year,Period time,Hour,Minute
 750-67-8428,Alex,Yangon,Member,Female,Health and beauty,74.69,7,26.1415,548.9715,Ewallet,522.83,4.761904762,26.1415,9.1,5,January,2019,PM,1,8
 226-31-3081,Giza,Naypyitaw,Normal,Female,Electronic accessories,15.28,5,3.82,80.22,Cash,76.4,4.761904762,3.82,9.6,8,March,2019,AM,10,29
 631-41-3108,Alex,Yangon,Normal,Female,Home and lifestyle,46.33,7,16.2155,340.5255,Credit card,324.31,4.761904762,16.2155,7.4,3,March,2019,PM,1,23
